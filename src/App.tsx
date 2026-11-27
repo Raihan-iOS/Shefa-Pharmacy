@@ -75,7 +75,6 @@ import {
   orders,
   prettyDate,
   prettyTime,
-  productOf,
   products,
   sales,
   series,
